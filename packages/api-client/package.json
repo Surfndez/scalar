@@ -368,7 +368,7 @@
     "nanoid": "catalog:*",
     "pretty-bytes": "catalog:*",
     "pretty-ms": "^9.3.0",
-    "shell-quote": "^1.8.1",
+    "shell-quote": "^1.8.4",
     "type-fest": "catalog:*",
     "vite-plugin-monaco-editor": "^1.1.0",
     "vue": "catalog:*",
